@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 ## bar chart
 
-#plt.bar(x, height, color = 'color name', width =value , label ='label name')
+#plt.bar(x-axis, y-axis, color = 'color name', width =value , label ='label name')
  
 product = ['A','B', 'C', 'D']
 sales =[1000, 1500, 800, 1200]
